@@ -20,6 +20,8 @@ resources:
         - name: demo-blob
           roles:
             - name: blobContributor
+          allowedIps:
+            - 0.0.0.0
       tables:
         - name: demotable
           roles:
