@@ -16,12 +16,12 @@ resources:
           - name: ffc-demo-apply-sub
   storage_accounts:
     - name: demo
+      allowedIps:
+        - 0.0.0.0
       containers:
         - name: demo-blob
           roles:
             - name: blobContributor
-          allowedIps:
-            - 0.0.0.0
       tables:
         - name: demotable
           roles:
