@@ -29,7 +29,7 @@ resources:
       endpoint: DEFRA
       type: github
       name: defra/fcp-pipeline-common
-      ref:  faa40ef32a2dd2fe4975df6d8739ee346cdf5c7b
+      ref:  refs/heads/feat/PL-1225-storage-account-ip-whitelist
 
 extends:
   template: fcp-common-pipeline.yaml@templates
