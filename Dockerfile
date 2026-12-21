@@ -6,7 +6,6 @@ ARG PORT_DEBUG=9229
 FROM defradigital/node-development:${PARENT_VERSION}@sha256:d518571a3cbb23cb5cd74400845bd4a8b830ca68cbaaf35979f11ed749f23bf7 AS development
 ARG PARENT_VERSION
 LABEL uk.gov.defra.ffc.parent-image=defradigital/node-development:${PARENT_VERSION}
-
 ARG PORT
 ARG PORT_DEBUG
 ENV PORT=${PORT}
@@ -15,8 +14,7 @@ EXPOSE ${PORT} ${PORT_DEBUG}
 COPY --chown=node:node package*.json ./
 RUN npm ci
 COPY --chown=node:node . .
-CMD [ "node", "app/index.js" ]
-
+CMD [ "npm", "run", "start:watch" ]
 
 # Production
 FROM defradigital/node:${PARENT_VERSION}@sha256:da4a6eccf378283905e57605b95c4b8d4dce82e199b0393a16af58957d0d6222 AS production
