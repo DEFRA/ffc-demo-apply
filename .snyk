@@ -45,7 +45,7 @@ ignore:
         expires: '2028-12-21T16:58:59.917Z'
   SNYK-JS-JSONBIGINT-608659:
     - applicationinsights >  @opentelemetry/tracing > @opentelemetry/resources > gcp-metadata > json-bigint:
-      reason: No fix
-      expires: '2028-12-21T16:58:59.917Z'
+        reason: No fix
+        expires: '2028-12-21T16:58:59.917Z'
 
 patch: {}
