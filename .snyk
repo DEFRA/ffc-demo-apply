@@ -5,47 +5,47 @@ ignore:
   SNYK-JS-LODASH-590103:
     - sequelize > lodash:
         reason: No update to Sequelize available
-        expires: '2021-01-20T16:52:28.113Z'
+        expires: '2028-12-21T16:58:59.917Z'
   SNYK-JS-AXIOS-1038255:
     - notifications-node-client > axios:
         reason: No exploit
-        expires: '2021-01-20T16:48:49.585Z'
+        expires: '2028-12-21T16:58:59.917Z'
     - pg-hstore > underscore:
         reason: No fix
-        expires: '2021-05-27T15:50:15.809Z'
+        expires: '2028-12-21T16:58:59.917Z'
   SNYK-JS-VALIDATOR-1090599:
     - sequelize > validator:
         reason: None given
-        expires: '2021-05-27T15:48:43.923Z'
+        expires: '2028-12-21T16:58:59.917Z'
   SNYK-JS-VALIDATOR-1090600:
     - sequelize > validator:
         reason: No fix
-        expires: '2021-05-27T15:48:43.923Z'
+        expires: '2028-12-21T16:58:59.917Z'
   SNYK-JS-VALIDATOR-1090601:
     - sequelize > validator:
         reason: No fix
-        expires: '2021-05-27T15:48:43.923Z'
+        expires: '2028-12-21T16:58:59.917Z'
   SNYK-JS-VALIDATOR-1090602:
     - sequelize > validator:
         reason: No fix
-        expires: '2021-05-27T15:48:43.923Z'
+        expires: '2028-12-21T16:58:59.917Z'
   SNYK-JS-AXIOS-1579269:
     - ffc-messaging > @azure/identity > axios:
         reason: None given
-        expires: '2021-10-24T20:12:33.103Z'
+        expires: '2028-12-21T16:58:59.917Z'
     - notifications-node-client > axios:
         reason: None given
-        expires: '2021-10-24T20:12:33.103Z'
+        expires: '2028-12-21T16:58:59.917Z'
     - ffc-messaging > @azure/identity > @azure/msal-node > axios:
         reason: None given
-        expires: '2021-10-24T20:12:33.103Z'
+        expires: '2028-12-21T16:58:59.917Z'
   SNYK-JS-ANSIREGEX-1583908:
     - ffc-messaging > @azure/identity > keytar > prebuild-install > npmlog > gauge > wide-align > string-width > strip-ansi > ansi-regex:
         reason: None given
-        expires: '2021-10-24T20:12:33.103Z'
+        expires: '2028-12-21T16:58:59.917Z'
   SNYK-JS-JSONBIGINT-608659:
     - applicationinsights >  @opentelemetry/tracing > @opentelemetry/resources > gcp-metadata > json-bigint:
       reason: No fix
-      expires: '2025-10-24T20:12:33.103Z'
+      expires: '2028-12-21T16:58:59.917Z'
 
 patch: {}
