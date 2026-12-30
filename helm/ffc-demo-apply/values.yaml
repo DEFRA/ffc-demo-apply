@@ -21,7 +21,9 @@ deployment:
   priorityClassName: low
   replicas: 1
   minReadySeconds: 5
-  imagePullSecret:
+  automountServiceAccountToken: false
+  runAsUser: 1000
+  runAsNonRoot: true
 
 container:
   imagePullPolicy: IfNotPresent
@@ -33,6 +35,8 @@ container:
   messageQueueHost: myservicebus.servicebus.windows.net
   appInsightsConsoleDebugEnabled: true
   port: 3000
+  readOnlyRootFilesystem: true
+  allowPrivilegeEscalation: false
 
 livenessProbe:
   path: /healthz
